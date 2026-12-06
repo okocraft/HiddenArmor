@@ -8,4 +8,4 @@ paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
 
 [plugins]
 
-paperNms = { id = "dev.siroshun.gradle.plugins.paper-nms", version = "2.0.0-beta.1" }
+paperNms = { id = "dev.siroshun.gradle.plugins.paper-nms", version = "2.0.0-beta.2" }
