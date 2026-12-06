@@ -127,4 +127,3 @@ public class HiddenArmorCommand {
         return sender.hasPermission(perm) || sender.isOp();
     }
 }
-
